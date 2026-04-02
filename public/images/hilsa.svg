@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0a0f1a"/>
+  <ellipse cx="400" cy="375" rx="355" ry="68" fill="#101828" opacity="0.7"/>
+  <!-- Hilsa body - thin, shiny, herring-like -->
+  <ellipse cx="380" cy="248" rx="230" ry="72" fill="#6878a8"/>
+  <ellipse cx="380" cy="248" rx="215" ry="60" fill="#788ab8"/>
+  <!-- Silver shine on side -->
+  <ellipse cx="360" cy="235" rx="150" ry="35" fill="#b8c8e0" opacity="0.6"/>
+  <ellipse cx="340" cy="228" rx="90" ry="20" fill="#d8e8f8" opacity="0.4"/>
+  <!-- Silver belly -->
+  <ellipse cx="380" cy="290" rx="180" ry="30" fill="#d0d8e8"/>
+  <!-- Deeply forked tail (hilsa characteristic) -->
+  <polygon points="162,248 85,175 120,248" fill="#5868a0"/>
+  <polygon points="162,248 85,320 120,248" fill="#5868a0"/>
+  <polygon points="165,248 92,180 126,248" fill="#6878b0"/>
+  <polygon points="165,248 92,316 126,248" fill="#6878b0"/>
+  <!-- Head - pointed snout -->
+  <ellipse cx="570" cy="248" rx="78" ry="68" fill="#6070a0"/>
+  <!-- Pointed snout extension -->
+  <polygon points="570,225 660,248 570,270" fill="#5868a0"/>
+  <polygon points="580,232 655,248 580,264" fill="#6878b0"/>
+  <!-- Eye -->
+  <circle cx="605" cy="232" r="16" fill="#f0f0e8"/>
+  <circle cx="608" cy="232" r="9" fill="#080810"/>
+  <circle cx="611" cy="229" r="3" fill="#fff"/>
+  <!-- Terminal mouth -->
+  <line x1="650" y1="248" x2="660" y2="248" stroke="#4858a0" stroke-width="3"/>
+  <!-- Dorsal fin -->
+  <polygon points="330,178 370,115 425,178" fill="#5060a0" opacity="0.85"/>
+  <line x1="345" y1="178" x2="358" y2="125" stroke="#7888c0" stroke-width="1.5"/>
+  <line x1="370" y1="178" x2="372" y2="118" stroke="#7888c0" stroke-width="1.5"/>
+  <line x1="395" y1="178" x2="398" y2="125" stroke="#7888c0" stroke-width="1.5"/>
+  <line x1="415" y1="178" x2="418" y2="138" stroke="#7888c0" stroke-width="1.5"/>
+  <!-- Axillary scale (hilsa has one) -->
+  <ellipse cx="555" cy="305" rx="48" ry="15" fill="#5060a0" transform="rotate(-25,555,305)"/>
+  <!-- Ventral scute row (hilsa characteristic - belly saw edge) -->
+  <g fill="#c0c8d8" stroke="#a0a8c0" stroke-width="0.5">
+    <polygon points="240,312 248,322 256,312"/>
+    <polygon points="256,312 264,322 272,312"/>
+    <polygon points="272,312 280,322 288,312"/>
+    <polygon points="288,312 296,322 304,312"/>
+    <polygon points="304,312 312,322 320,312"/>
+    <polygon points="320,312 328,322 336,312"/>
+    <polygon points="336,312 344,322 352,312"/>
+    <polygon points="352,312 360,322 368,312"/>
+    <polygon points="368,312 376,322 384,312"/>
+    <polygon points="384,312 392,322 400,312"/>
+    <polygon points="400,312 408,322 416,312"/>
+    <polygon points="416,312 424,322 432,312"/>
+    <polygon points="432,312 440,322 448,312"/>
+    <polygon points="448,312 456,322 464,312"/>
+    <polygon points="464,312 472,322 480,312"/>
+    <polygon points="480,312 488,322 496,312"/>
+    <polygon points="496,312 504,322 512,312"/>
+    <polygon points="512,312 520,322 528,312"/>
+  </g>
+  <!-- Silver scale sheen -->
+  <g fill="none" stroke="#8898c8" stroke-width="0.8" opacity="0.4">
+    <path d="M230,222 Q255,212 280,222 Q255,232 230,222Z"/>
+    <path d="M275,222 Q300,212 325,222 Q300,232 275,222Z"/>
+    <path d="M320,222 Q345,212 370,222 Q345,232 320,222Z"/>
+    <path d="M365,222 Q390,212 415,222 Q390,232 365,222Z"/>
+    <path d="M253,242 Q278,232 303,242 Q278,252 253,242Z"/>
+    <path d="M298,242 Q323,232 348,242 Q323,252 298,242Z"/>
+    <path d="M343,242 Q368,232 393,242 Q368,252 343,242Z"/>
+  </g>
+  <text x="400" y="455" font-family="Georgia,serif" font-size="26" fill="#d2b48c" text-anchor="middle" font-weight="bold">Hilsa · Tenualosa ilisha</text>
+</svg>

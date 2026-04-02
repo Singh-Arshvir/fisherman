@@ -1,0 +1,420 @@
+/* 
+    Rural Fisherman's Portfolio - Riverine Heritage Design
+    Theme: Organic, Grounded, Earthy
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap');
+
+:root {
+    --bg-river: #0b1a0d;
+    --bg-surface: #1a2a1c;
+    --accent: #d2b48c;
+    --accent-glow: rgba(210, 180, 140, 0.35);
+    --text-primary: #f0f7f0;
+    --text-secondary: #9aad9a;
+    --glass-bg: rgba(15, 32, 17, 0.75);
+    --glass-border: rgba(210, 180, 140, 0.2);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+    background: var(--bg-river);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    font-family: 'Outfit', sans-serif;
+    line-height: 1.6;
+}
+
+/* ──────────────────────────────
+   PORTFOLIO LAYOUT
+────────────────────────────── */
+.portfolio-container { position: relative; }
+
+.section {
+    min-height: 100vh;
+    padding: 7rem 10% 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+/* ──────────────────────────────
+   NAVIGATION
+────────────────────────────── */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1.2rem 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 200;
+    background: linear-gradient(to bottom, rgba(11,26,13,0.95), transparent);
+    backdrop-filter: blur(8px);
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+.nav-links { display: flex; gap: 2rem; }
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover { color: var(--accent); }
+
+/* ──────────────────────────────
+   HERO — VIDEO BACKGROUND
+────────────────────────────── */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    background: #020d04;
+}
+
+.video-bg-wrap {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.video-bg-frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    border: none;
+    object-fit: cover;
+}
+
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(11, 26, 13, 0.55) 0%,
+        rgba(11, 26, 13, 0.3) 50%,
+        rgba(11, 26, 13, 0.85) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* ──────────────────────────────
+   TYPOGRAPHY
+────────────────────────────── */
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+.main-title {
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+}
+
+.rural-slug {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--accent);
+    letter-spacing: 0.2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.rural-slug::before {
+    content: '';
+    width: 25px;
+    height: 1px;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+
+/* ──────────────────────────────
+   GLASS PANEL
+────────────────────────────── */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.glass-panel:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+/* ──────────────────────────────
+   FISH CARD GRID
+────────────────────────────── */
+.fish-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.75rem;
+}
+
+.fish-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    backdrop-filter: blur(12px);
+}
+.fish-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: var(--accent);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.5), 0 0 20px var(--accent-glow);
+}
+
+.fish-img {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.fish-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 26, 13, 0);
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 1rem;
+    transition: background 0.3s ease;
+}
+.fish-card:hover .fish-overlay {
+    background: rgba(11, 26, 13, 0.4);
+}
+
+.fish-tap-hint {
+    background: var(--accent);
+    color: var(--bg-river);
+    padding: 0.35rem 0.9rem;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.fish-card:hover .fish-tap-hint {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fish-card-body {
+    padding: 1.5rem;
+}
+.fish-name {
+    font-size: 1.4rem;
+    margin: 0.5rem 0 0.3rem;
+    color: var(--text-primary);
+}
+.fish-habitat {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+/* ──────────────────────────────
+   BADGE
+────────────────────────────── */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.8rem;
+    background: rgba(210, 180, 140, 0.15);
+    color: var(--accent);
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+}
+
+/* ──────────────────────────────
+   FISH MODAL
+────────────────────────────── */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    backdrop-filter: blur(6px);
+    animation: fadeIn 0.25s ease;
+}
+
+.modal-panel {
+    max-width: 680px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 0 !important;
+    border-radius: 22px !important;
+    animation: slideUp 0.3s ease;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(0,0,0,0.5);
+    border: 1px solid var(--glass-border);
+    color: var(--text-primary);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: background 0.2s ease;
+}
+.modal-close:hover { background: var(--accent); color: var(--bg-river); }
+
+.modal-img {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 22px 22px 0 0;
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+.modal-title {
+    font-size: 2.2rem;
+    color: var(--text-primary);
+    margin: 0.5rem 0 1.5rem;
+}
+
+.modal-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--glass-border);
+    margin-bottom: 1.5rem;
+}
+
+.stat-item .label {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    letter-spacing: 0.08rem;
+    margin-bottom: 0.25rem;
+}
+.stat-item .value {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.modal-tip {
+    background: rgba(210, 180, 140, 0.08);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+.tip-label {
+    display: block;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+.modal-tip p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+/* ──────────────────────────────
+   UTILITIES
+────────────────────────────── */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3.5rem;
+    align-items: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.9rem 2.2rem;
+    background: var(--accent);
+    color: var(--bg-river);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-family: 'Outfit', sans-serif;
+}
+.btn:hover {
+    background: #e6ccae;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px var(--accent-glow);
+}
+
+/* ──────────────────────────────
+   ANIMATIONS
+────────────────────────────── */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ──────────────────────────────
+   RESPONSIVE
+────────────────────────────── */
+@media (max-width: 968px) {
+    .grid-2 { grid-template-columns: 1fr; gap: 2rem; }
+    .section { padding: 5rem 5% 3rem; }
+    nav { padding: 1.2rem 5%; }
+    .nav-links { display: none; }
+    .modal-stats { grid-template-columns: 1fr; }
+}
